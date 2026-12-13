@@ -142,5 +142,5 @@ python evaluate.py \
 | Davis | 0.151 | 0.796 | 0.921 |
 | KIBA | 0.135 | 0.798 | 0.895 |
 
-These values are the results reported in the manuscript. Reproduction depends on using the same processed data, split files, random seeds and software environment.
+
 
